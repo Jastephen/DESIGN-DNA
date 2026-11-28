@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<title>Jason Jonathan — Product Designer</title>
+<meta name="description" content="Portfolio of Jason Jonathan, exploring simplicity, adaptability, and personal expression through product design."><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    overscroll-behavior: none;
+  }
+  main > :first-child {
+    margin-top: 0 !important;
+  }
+  main > :last-child {
+    margin-bottom: 0 !important;
+  }
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Sophisticated Easing Curves & Staggered Reveal Animations */
+:root {
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes entranceFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseRadar {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes liveStatusBlink {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(162, 181, 255, 0.6);
+  }
+  50% {
+    opacity: 0.55;
+    box-shadow: 0 0 8px 3px rgba(162, 181, 255, 0.35);
+  }
+}
+
+@keyframes liveStatusGreen {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7);
+  }
+  50% {
+    opacity: 0.5;
+    box-shadow: 0 0 10px 4px rgba(74, 222, 128, 0.35);
+  }
+}
+
+@keyframes subtleShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.anim-reveal {
+  opacity: 0;
+  animation: entranceFadeUp 0.85s var(--ease-spring) forwards;
+}
+.delay-1 { animation-delay: 0.05s; }
+.delay-2 { animation-delay: 0.15s; }
+.delay-3 { animation-delay: 0.28s; }
+.delay-4 { animation-delay: 0.42s; }
+.delay-5 { animation-delay: 0.56s; }
+.delay-6 { animation-delay: 0.7s; }
+
+.radar-ping {
+  animation: pulseRadar 2.4s infinite cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.live-indicator-comm {
+  animation: liveStatusGreen 2.2s infinite ease-in-out;
+}
+.live-indicator-cat {
+  animation: liveStatusBlink 2.6s infinite ease-in-out;
+}
+
+/* Nav Item Hover Line Underline Expansion */
+.nav-interactive-link {
+  position: relative;
+}
+.nav-interactive-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 1px;
+  background-color: #ffffff;
+  transition: width 0.3s var(--ease-spring), left 0.3s var(--ease-spring);
+}
+.nav-interactive-link:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* Card Active / Focused Beacons */
+.beacon-highlight {
+  background-color: rgba(53, 53, 51, 0.95) !important;
+  transform: translateY(-3px) scale(1.04) !important;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.18) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-reveal, .radar-ping, .live-indicator-comm, .live-indicator-cat {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#e5e2de","on-primary":"#32302b","on-tertiary-fixed-variant":"#7e2c00","on-primary-fixed":"#1c1c16","surface-container":"#20201e","primary":"#ffffff","on-secondary-fixed-variant":"#133da7","surface-container-highest":"#353533","outline":"#939188","on-surface-variant":"#cac6bd","on-tertiary-fixed":"#370e00","on-primary-container":"#66645d","inverse-primary":"#605e57","on-primary-fixed-variant":"#484740","surface-tint":"#cac6be","surface-container-lowest":"#0e0e0d","on-secondary-fixed":"#001550","on-error":"#690005","error-container":"#93000a","secondary-fixed-dim":"#b6c4ff","secondary-container":"#173faa","background":"#131312","primary-fixed":"#e6e2d9","on-tertiary":"#591c00","tertiary-fixed":"#ffdbce","on-secondary-container":"#a2b5ff","tertiary":"#ffffff","on-secondary":"#00277f","tertiary-container":"#ffdbce","tertiary-fixed-dim":"#ffb598","surface-container-high":"#2a2a28","surface":"#131312","primary-fixed-dim":"#cac6be","on-tertiary-container":"#ac430d","surface-dim":"#131312","on-error-container":"#ffdad6","outline-variant":"#484740","secondary":"#b6c4ff","inverse-on-surface":"#31302e","surface-variant":"#353533","surface-container-low":"#1c1c1a","primary-container":"#e6e2d9","on-background":"#e5e2de","inverse-surface":"#e5e2de","secondary-fixed":"#dce1ff","error":"#ffb4ab","surface-bright":"#393937"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"3rem","gutter":"1.5rem","margin":"3rem","space-xs":"0.25rem","space-md":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","gutter-mobile":"1rem","margin-mobile":"1.25rem"},"fontFamily":{"headline-sm":["Instrument Sans"],"headline-lg-mobile":["Instrument Sans"],"display-mobile":["Instrument Sans"],"nav-label":["Instrument Sans"],"mono-spec":["IBM Plex Mono"],"display":["Instrument Sans"],"headline-md":["Instrument Sans"],"body-md":["Instrument Sans"],"body-lg":["Instrument Sans"],"headline-lg":["Instrument Sans"],"mono-label":["IBM Plex Mono"]},"fontSize":{"headline-sm":["1.375rem",{"lineHeight":"1.625rem","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg-mobile":["2rem",{"lineHeight":"2.25rem","letterSpacing":"-0.015em","fontWeight":"700"}],"display-mobile":["2.75rem",{"lineHeight":"3rem","letterSpacing":"-0.025em","fontWeight":"700"}],"nav-label":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.01em","fontWeight":"500"}],"mono-spec":["0.8125rem",{"lineHeight":"1.25rem","letterSpacing":"0.02em","fontWeight":"400"}],"display":["4.5rem",{"lineHeight":"4.75rem","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-md":["2rem",{"lineHeight":"2.25rem","letterSpacing":"-0.015em","fontWeight":"600"}],"body-md":["0.9375rem",{"lineHeight":"1.5rem","letterSpacing":"0","fontWeight":"400"}],"body-lg":["1.125rem",{"lineHeight":"1.75rem","letterSpacing":"-0.005em","fontWeight":"400"}],"headline-lg":["3rem",{"lineHeight":"3.25rem","letterSpacing":"-0.02em","fontWeight":"700"}],"mono-label":["0.6875rem",{"lineHeight":"1rem","letterSpacing":"0.08em","fontWeight":"500"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,400&display=swap" rel="stylesheet">
+<style id="portfolio-type-system">
+  h1,h2,h3,h4,.font-bricolage,.font-headline-lg,.font-headline-md,.font-headline-sm,.font-display { font-family: 'Bricolage Grotesque', sans-serif !important; }
+  body,p,li,nav,button,input,textarea,.font-dmsans,.font-body-md,.font-body-lg { font-family: 'DM Sans', sans-serif; }
+  .font-mono-spec,.font-mono-label,.font-mono { font-family: 'IBM Plex Mono', monospace !important; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+
+</head><body class="bg-surface-container text-on-surface font-body-md text-body-md antialiased selection:bg-surface-container-highest selection:text-primary"><header class="fixed top-0 w-full z-50 bg-surface-container/90 backdrop-blur-md border-b border-outline-variant/30 transition-all duration-300"><div class="h-16 w-full px-margin-mobile md:px-margin flex items-center justify-between"><a class="flex items-center gap-space-sm group text-decoration-none" data-path="home" href="index.html"><span class="w-1.5 h-1.5 rounded-full bg-secondary-container transition-transform duration-300 group-hover:scale-150 group-hover:bg-primary shadow-sm"></span><span class="font-mono-spec text-mono-spec tracking-wider uppercase text-on-surface hover:text-primary transition-colors duration-200">JASON JONATHAN / PRODUCT DESIGNER</span></a><nav class="flex items-center gap-space-md" data-active-classes="text-primary bg-surface-container-high rounded px-space-sm py-1 font-medium"><a aria-current="page" class="transition-all duration-300 text-primary bg-surface-container-high shadow-[0_0_12px_rgba(255,255,255,0.06)] rounded px-space-sm py-1 font-medium hover:bg-surface-container-highest" data-path="home" href="index.html">HOME</a><a class="nav-interactive-link font-nav-label text-nav-label text-on-surface-variant hover:text-primary transition-colors duration-200 px-space-xs py-1" data-path="works" href="works.html">WORKS</a><a class="nav-interactive-link font-nav-label text-nav-label text-on-surface-variant hover:text-primary transition-colors duration-200 px-space-xs py-1" data-path="design-dna" href="design-dna.html">DESIGN DNA</a><a class="nav-interactive-link font-nav-label text-nav-label text-on-surface-variant hover:text-primary transition-colors duration-200 px-space-xs py-1" data-path="about" href="about.html">ABOUT</a></nav></div></header><main class="w-full pt-16 bg-surface-container min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Archival Ticker & Metadata Bar -->
+<div class="anim-reveal delay-1 w-full px-margin-mobile md:px-margin pt-space-lg pb-space-md flex flex-col md:flex-row md:items-center justify-between gap-space-sm bg-surface-container">
+<div class="flex items-center gap-space-sm">
+<span class="relative flex h-2 w-2 items-center justify-center">
+<span class="radar-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-75"></span>
+<span class="live-indicator-cat relative inline-flex rounded-full h-1.5 w-1.5 bg-secondary-container"></span>
+</span>
+<span class="font-mono-label text-mono-label uppercase tracking-widest text-on-surface-variant">
+        PORTFOLIO CATALOGUE // JJ-2025 // EDITION 01
+      </span>
+</div>
+<div class="flex items-center gap-space-md text-on-surface-variant font-mono-spec text-mono-spec">
+<span>JAKARTA / WEST JAVA FABRICATION</span>
+<span class="text-outline-variant">/</span>
+<span>GMT +7</span>
+<span class="text-outline-variant">/</span>
+<div class="flex items-center gap-2 group cursor-default">
+<span class="relative flex h-2 w-2 items-center justify-center">
+<span class="live-indicator-comm relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+</span>
+<span class="text-primary font-medium tracking-wide">AVAILABLE FOR COMMISSIONS</span>
+</div>
+</div>
+</div>
+<!-- Hero Editorial Headline Block -->
+<section class="anim-reveal delay-2 w-full px-margin-mobile md:px-margin pt-space-lg pb-space-xl bg-surface-container">
+<div class="max-w-6xl flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs text-secondary-fixed font-mono-label text-mono-label uppercase tracking-wider">
+<span>[00]</span>
+<span>INDEX // INTRODUCTORY STATEMENT</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight max-w-4xl">
+        Designing objects for everyday life.
+      </h1>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-lg pt-space-xs">
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+          Exploring simplicity, adaptability, and personal expression through functional product design. Grounded in structural discipline, material honesty, and bespoke mechanical utility.
+        </p>
+<div class="flex items-center gap-space-sm shrink-0">
+<a class="group relative overflow-hidden inline-flex items-center gap-space-sm px-space-md py-space-sm bg-primary-fixed text-on-primary-fixed font-nav-label text-nav-label font-medium hover:bg-secondary-container hover:text-primary transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] rounded shadow-sm hover:shadow-[0_4px_20px_rgba(23,63,170,0.35)] active:scale-95" data-path="works" href="works.html">
+<!-- Ambient shimmer glow -->
+<span class="absolute inset-0 w-1/2 h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -skew-x-12 -translate-x-full group-hover:translate-x-[250%] transition-transform duration-1000 ease-out pointer-events-none"></span>
+<span class="relative z-10 font-medium">EXPLORE WORKS</span>
+<span class="relative z-10 transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-1 group-hover:-translate-y-0.5 font-mono-spec">↗</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm bg-surface-container-high border border-outline-variant/30 text-on-surface hover:text-primary hover:bg-surface-container-highest hover:border-outline transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] font-nav-label text-nav-label rounded active:scale-95 shadow-sm" data-path="design-dna" href="design-dna.html">
+<span>DESIGN DNA</span>
+<span class="font-mono-spec text-mono-label text-on-surface-variant transition-colors group-hover:text-primary">04</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Visual Stage -->
+<section class="anim-reveal delay-3 w-full px-margin-mobile md:px-margin pb-space-xl bg-surface-container">
+<div class="w-full bg-surface-container-low rounded-lg p-space-sm sm:p-space-md flex flex-col gap-space-sm shadow-xl border border-outline-variant/20 transition-all duration-300 hover:border-outline-variant/40">
+<!-- Stage Header Meta Bar -->
+<div class="w-full px-space-xs py-space-xs flex flex-wrap items-center justify-between gap-space-sm font-mono-spec text-mono-spec text-on-surface-variant">
+<div class="flex items-center gap-space-sm">
+<span class="text-primary font-medium tracking-wide">[ STUDIO ATELIER // JJ-2025 // THREE FABRICATED PROTOTYPES ]</span>
+</div>
+<div class="hidden sm:flex items-center gap-space-md font-mono-label text-mono-label text-outline">
+<span class="hover:text-primary transition-colors cursor-default">SPECIMEN: JJ-TRIAD-A</span>
+<span>SCALE 1:1</span>
+<span>STUDIO CAPTURE #79</span>
+</div>
+</div>
+<!-- Main Photographic Canvas with Interactive Cursor Spotlight & Radar Hotspots -->
+<div class="relative w-full aspect-[16/9] overflow-hidden rounded bg-surface-container-lowest flex items-center justify-center select-none group" id="stage-viewport">
+<!-- Ambient Cursor Follower Spotlight Layer -->
+<div class="pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10" id="spotlight-overlay" style="background: radial-gradient(600px circle at 50% 50%, rgba(255, 255, 255, 0.07), transparent 60%);"></div>
+<!-- Primary Artifact Image -->
+<img alt="Studio presentation of three fabricated physical prototypes: Shift extendable modular coffee table in speckled recycled HDPE, Carry iPad messenger bag in heather felt with cobalt and ochre straps, and Weave chair in stainless steel bent tube with tensioned cobalt webbing" class="w-full h-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]" id="hero-composite-img" src="assets/home-hero.png"/>
+<!-- Overlay Interactive Telemetry Hotspots -->
+<!-- Hotspot 01: Shift Table (Left) -->
+<div class="absolute left-[8%] bottom-[12%] sm:left-[12%] sm:bottom-[16%] w-1/3 sm:w-1/4 h-2/5 cursor-pointer z-20 flex flex-col justify-end p-space-xs" data-target="card-shift" id="hotspot-shift">
+<div class="beacon-pill backdrop-blur-md bg-surface-container-lowest/85 border border-outline-variant/40 text-on-surface px-space-sm py-space-xs rounded flex items-center gap-space-xs w-max transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-surface-container-high hover:scale-105 hover:border-amber-400/70 shadow-lg" id="beacon-shift">
+<span class="relative flex h-2.5 w-2.5 items-center justify-center">
+<span class="radar-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed-dim opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary-fixed-dim"></span>
+</span>
+<span class="font-mono-spec text-mono-spec uppercase text-primary font-medium tracking-wide">01 / SHIFT TABLE</span>
+<span class="font-mono-label text-mono-label text-outline-variant hidden md:inline tracking-wider">KINETIC HDPE</span>
+</div>
+</div>
+<!-- Hotspot 02: Carry Messenger Bag (Center) -->
+<div class="absolute left-[45%] bottom-[10%] sm:left-[47%] sm:bottom-[14%] w-1/4 sm:w-1/5 h-1/3 cursor-pointer z-20 flex flex-col justify-end p-space-xs" data-target="card-carry" id="hotspot-carry">
+<div class="beacon-pill backdrop-blur-md bg-surface-container-lowest/85 border border-outline-variant/40 text-on-surface px-space-sm py-space-xs rounded flex items-center gap-space-xs w-max transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-surface-container-high hover:scale-105 hover:border-blue-400/70 shadow-lg" id="beacon-carry">
+<span class="relative flex h-2.5 w-2.5 items-center justify-center">
+<span class="radar-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-fixed"></span>
+</span>
+<span class="font-mono-spec text-mono-spec uppercase text-primary font-medium tracking-wide">03 / CARRY BAG</span>
+<span class="font-mono-label text-mono-label text-outline-variant hidden md:inline tracking-wider">MOLDED FELT</span>
+</div>
+</div>
+<!-- Hotspot 03: Weave Chair (Right) -->
+<div class="absolute right-[8%] bottom-[18%] sm:right-[12%] sm:bottom-[22%] w-1/3 sm:w-1/4 h-3/5 cursor-pointer z-20 flex flex-col justify-start p-space-xs items-end" data-target="card-weave" id="hotspot-weave">
+<div class="beacon-pill backdrop-blur-md bg-surface-container-lowest/85 border border-outline-variant/40 text-on-surface px-space-sm py-space-xs rounded flex items-center gap-space-xs w-max transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-surface-container-high hover:scale-105 hover:border-indigo-400/70 shadow-lg" id="beacon-weave">
+<span class="relative flex h-2.5 w-2.5 items-center justify-center">
+<span class="radar-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="font-mono-spec text-mono-spec uppercase text-primary font-medium tracking-wide">02 / WEAVE CHAIR</span>
+<span class="font-mono-label text-mono-label text-outline-variant hidden md:inline tracking-wider">TUBE + WEBBING</span>
+</div>
+</div>
+<!-- Datum Coordinate Watermark -->
+<div class="absolute bottom-space-sm right-space-sm pointer-events-none font-mono-label text-mono-label text-outline/60 tracking-widest hidden md:block select-none">
+          STUDIO REF: LAT -6.2088° S / LON 106.8456° E
+        </div>
+</div>
+<!-- Live Inspection Telemetry Readout -->
+<div class="w-full bg-surface-container border border-outline-variant/20 px-space-md py-space-sm rounded flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs text-on-surface-variant font-mono-spec text-mono-spec transition-colors duration-200">
+<div class="flex items-center gap-space-sm">
+<span class="text-outline uppercase">PROMPT / FOCUS:</span>
+<span class="text-primary font-medium tracking-wide transition-all duration-200" id="telemetry-readout">3 Fabricated Objects // Ready for Physical Batch Fabrication</span>
+</div>
+<div class="flex items-center gap-space-md text-mono-label text-outline">
+<span class="hover:text-on-surface-variant transition-colors cursor-default">SLIDING RUNNERS: OK</span>
+<span>•</span>
+<span class="hover:text-on-surface-variant transition-colors cursor-default">WEBBING TENSION: 420N</span>
+<span>•</span>
+<span class="hover:text-on-surface-variant transition-colors cursor-default">SHELL RIGIDITY: ISO-68</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Disciplines / Triad Architectural Specs (3-Column Layout) -->
+<section class="anim-reveal delay-4 w-full px-margin-mobile md:px-margin pb-space-xl bg-surface-container">
+<div class="w-full grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Column 01: Shift Table -->
+<article class="group relative bg-surface-container-low border border-outline-variant/30 hover:border-[#ffb598]/60 transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5 hover:shadow-[0_12px_32px_rgba(0,0,0,0.45)] rounded-lg p-space-lg flex flex-col justify-between gap-space-md" id="card-shift">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-mono-label text-mono-label uppercase text-secondary-fixed tracking-wider bg-surface-container-highest px-space-xs py-0.5 rounded transition-transform duration-300 group-hover:scale-105 group-hover:bg-[#ffb598]/20 group-hover:text-primary">
+              01 // KINETIC SURFACE
+            </span>
+<span class="relative flex h-2.5 w-2.5 items-center justify-center">
+<span class="radar-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed-dim opacity-0 group-hover:opacity-80 transition-opacity"></span>
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim transition-transform duration-300 group-hover:scale-125"></span>
+</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-primary tracking-tight transition-colors duration-200 group-hover:text-white">
+              SHIFT Table
+            </h2>
+<span class="font-mono-spec text-mono-spec text-outline">
+              Extendable Modular Coffee Table
+            </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Constructed from thick compression-molded speckled recycled HDPE slabs. Features an integrated concealed linear track allowing smooth two-stage surface expansion for adaptable studio gatherings.
+          </p>
+<!-- Specifications Mini-Table -->
+<div class="flex flex-col gap-space-xs pt-space-xs font-mono-spec text-mono-spec bg-surface-container-lowest/60 p-space-sm rounded border border-outline-variant/15 transition-colors duration-200 group-hover:border-outline-variant/35">
+<div class="flex justify-between items-center text-outline">
+<span>MATERIAL</span>
+<span class="text-on-surface font-medium">100% Recycled HDPE Slabs</span>
+</div>
+<div class="flex justify-between items-center text-outline">
+<span>MECHANISM</span>
+<span class="text-on-surface font-medium">Dual-deck Telescopic Runner</span>
+</div>
+<div class="flex justify-between items-center text-outline">
+<span>FOOTPRINT</span>
+<span class="text-on-surface font-medium">680 × 520 → 1120 mm</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between border-t border-outline-variant/20">
+<a class="inline-flex items-center gap-space-xs font-mono-spec text-mono-spec text-secondary-fixed hover:text-primary transition-all duration-200 group/link" data-path="works" href="works.html">
+<span class="underline underline-offset-4 decoration-transparent group-hover/link:decoration-current transition-all">[01] VIEW SPECIFICATION</span>
+<span class="transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/link:translate-x-1.5">→</span>
+</a>
+<span class="font-mono-label text-mono-label text-outline group-hover:text-on-surface-variant transition-colors">v2.4 PROTOTYPE</span>
+</div>
+</article>
+<!-- Column 02: Weave Chair -->
+<article class="group relative bg-surface-container-low border border-outline-variant/30 hover:border-secondary/60 transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5 hover:shadow-[0_12px_32px_rgba(0,0,0,0.45)] rounded-lg p-space-lg flex flex-col justify-between gap-space-md" id="card-weave">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-mono-label text-mono-label uppercase text-secondary-fixed tracking-wider bg-surface-container-highest px-space-xs py-0.5 rounded transition-transform duration-300 group-hover:scale-105 group-hover:bg-secondary/20 group-hover:text-primary">
+              02 // TACTILE SEATING
+            </span>
+<span class="relative flex h-2.5 w-2.5 items-center justify-center">
+<span class="radar-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-0 group-hover:opacity-80 transition-opacity"></span>
+<span class="w-2 h-2 rounded-full bg-secondary transition-transform duration-300 group-hover:scale-125"></span>
+</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-primary tracking-tight transition-colors duration-200 group-hover:text-white">
+              WEAVE Chair
+            </h2>
+<span class="font-mono-spec text-mono-spec text-outline">
+              Bent Tube Tension Strap Seat
+            </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Satin-brushed 304 stainless steel continuous tubular frame interlaced with high-tenacity cobalt blue nylon webbing. Balanced structural lightness with zero glue or complex tool assemblies.
+          </p>
+<!-- Specifications Mini-Table -->
+<div class="flex flex-col gap-space-xs pt-space-xs font-mono-spec text-mono-spec bg-surface-container-lowest/60 p-space-sm rounded border border-outline-variant/15 transition-colors duration-200 group-hover:border-outline-variant/35">
+<div class="flex justify-between items-center text-outline">
+<span>STRUCTURE</span>
+<span class="text-on-surface font-medium">Ø25mm 304 Stainless Steel</span>
+</div>
+<div class="flex justify-between items-center text-outline">
+<span>SUSPENSION</span>
+<span class="text-on-surface font-medium">Cobalt 50mm Poly Webbing</span>
+</div>
+<div class="flex justify-between items-center text-outline">
+<span>ERGONOMICS</span>
+<span class="text-on-surface font-medium">Self-adjusting Lumbar Give</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between border-t border-outline-variant/20">
+<a class="inline-flex items-center gap-space-xs font-mono-spec text-mono-spec text-secondary-fixed hover:text-primary transition-all duration-200 group/link" data-path="works" href="works.html">
+<span class="underline underline-offset-4 decoration-transparent group-hover/link:decoration-current transition-all">[02] VIEW SPECIFICATION</span>
+<span class="transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/link:translate-x-1.5">→</span>
+</a>
+<span class="font-mono-label text-mono-label text-outline group-hover:text-on-surface-variant transition-colors">FABRICATED</span>
+</div>
+</article>
+<!-- Column 03: Carry Bag -->
+<article class="group relative bg-surface-container-low border border-outline-variant/30 hover:border-secondary-fixed/60 transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5 hover:shadow-[0_12px_32px_rgba(0,0,0,0.45)] rounded-lg p-space-lg flex flex-col justify-between gap-space-md" id="card-carry">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-mono-label text-mono-label uppercase text-secondary-fixed tracking-wider bg-surface-container-highest px-space-xs py-0.5 rounded transition-transform duration-300 group-hover:scale-105 group-hover:bg-secondary-fixed/20 group-hover:text-primary">
+              03 // MODULAR SOFTGOODS
+            </span>
+<span class="relative flex h-2.5 w-2.5 items-center justify-center">
+<span class="radar-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-0 group-hover:opacity-80 transition-opacity"></span>
+<span class="w-2 h-2 rounded-full bg-secondary-fixed transition-transform duration-300 group-hover:scale-125"></span>
+</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-primary tracking-tight transition-colors duration-200 group-hover:text-white">
+              CARRY Bag
+            </h2>
+<span class="font-mono-spec text-mono-spec text-outline">
+              Tablet &amp; Daily Instrument Carrier
+            </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Thermoformed recycled polyester heather felt shell protected with water-repellent coating. Front quick-release cobalt pocket with military-grade rust-orange compression webbing.
+          </p>
+<!-- Specifications Mini-Table -->
+<div class="flex flex-col gap-space-xs pt-space-xs font-mono-spec text-mono-spec bg-surface-container-lowest/60 p-space-sm rounded border border-outline-variant/15 transition-colors duration-200 group-hover:border-outline-variant/35">
+<div class="flex justify-between items-center text-outline">
+<span>MAIN BODY</span>
+<span class="text-on-surface font-medium">Thermoformed PET Felt 4mm</span>
+</div>
+<div class="flex justify-between items-center text-outline">
+<span>MODULAR BAY</span>
+<span class="text-on-surface font-medium">Cobalt Ripstop + Acetyl Clasp</span>
+</div>
+<div class="flex justify-between items-center text-outline">
+<span>CAPACITY</span>
+<span class="text-on-surface font-medium">11-inch iPad Pro + Rig Gear</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between border-t border-outline-variant/20">
+<a class="inline-flex items-center gap-space-xs font-mono-spec text-mono-spec text-secondary-fixed hover:text-primary transition-all duration-200 group/link" data-path="works" href="works.html">
+<span class="underline underline-offset-4 decoration-transparent group-hover/link:decoration-current transition-all">[03] VIEW SPECIFICATION</span>
+<span class="transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/link:translate-x-1.5">→</span>
+</a>
+<span class="font-mono-label text-mono-label text-outline group-hover:text-on-surface-variant transition-colors">STUDIO RUN</span>
+</div>
+</article>
+</div>
+</section>
+<!-- Studio Ethos Manifesto Banner -->
+<section class="anim-reveal delay-5 w-full px-margin-mobile md:px-margin pb-space-xl bg-surface-container">
+<div class="w-full bg-surface-container-low border border-outline-variant/30 rounded-lg p-space-lg md:p-space-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg shadow-lg hover:border-outline-variant/60 transition-colors duration-300">
+<div class="flex flex-col gap-space-xs max-w-3xl">
+<div class="flex items-center gap-space-xs font-mono-label text-mono-label uppercase tracking-widest text-secondary-fixed">
+<span>// PHILOSOPHY</span>
+<span>•</span>
+<span>CORE FORMULATION</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary tracking-tight">
+          Simple Core, Personal Form.
+        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed pt-space-xs">
+          Turning everyday products into adaptable objects that users can personalize without making them complicated. Built with high mechanical integrity in West Java workshops.
+        </p>
+</div>
+<div class="flex flex-col items-start md:items-end gap-space-sm shrink-0">
+<a class="group px-space-md py-space-sm bg-surface-container-high hover:bg-surface-container-highest border border-outline-variant/40 hover:border-outline text-primary font-nav-label text-nav-label font-medium rounded transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] flex items-center gap-space-xs active:scale-95 shadow-sm hover:shadow-[0_4px_16px_rgba(255,255,255,0.06)]" data-path="about" href="about.html">
+<span>READ STUDIO PROFILE</span>
+<span class="font-mono-spec transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-1">→</span>
+</a>
+<span class="font-mono-label text-mono-label text-outline uppercase tracking-wider">
+          ATELIER EST. 2021
+        </span>
+</div>
+</div>
+</section>
+<!-- Quick Fabrication Matrix Preview -->
+<section class="anim-reveal delay-6 w-full px-margin-mobile md:px-margin pb-space-xl bg-surface-container">
+<div class="w-full flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-mono-label text-mono-label uppercase text-secondary-fixed tracking-wider">[SPEC LOG]</span>
+<span class="font-mono-label text-mono-label uppercase text-outline">SELECTED DESIGN METRICS</span>
+</div>
+<a class="group inline-flex items-center gap-1 font-mono-spec text-mono-spec text-on-surface-variant hover:text-primary transition-colors" data-path="works" href="works.html">
+<span>ALL 3 PROJECTS</span>
+<span class="transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-1">→</span>
+</a>
+</div>
+<div class="w-full overflow-x-auto rounded bg-surface-container-low border border-outline-variant/30 shadow-sm">
+<table class="w-full text-left font-mono-spec text-mono-spec text-on-surface border-collapse min-w-[640px]">
+<thead>
+<tr class="bg-surface-container-high text-outline text-mono-label uppercase tracking-wider border-b border-outline-variant/30">
+<th class="py-space-sm px-space-md font-medium">REF</th>
+<th class="py-space-sm px-space-md font-medium">DESIGN NAME</th>
+<th class="py-space-sm px-space-md font-medium">CATEGORY</th>
+<th class="py-space-sm px-space-md font-medium">PRIMARY MEDIUM</th>
+<th class="py-space-sm px-space-md font-medium">CYCLE STATUS</th>
+<th class="py-space-sm px-space-md font-medium text-right">ACTION</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/15 text-on-surface-variant">
+<tr class="hover:bg-surface-container-high/70 hover:text-on-surface transition-colors duration-150 group cursor-pointer" data-target="card-shift">
+<td class="py-space-sm px-space-md font-medium text-primary">
+<span class="inline-block px-1.5 py-0.5 rounded bg-surface-container-highest/60 group-hover:bg-tertiary-container/20 group-hover:text-primary transition-all">JJ-01</span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface font-medium group-hover:text-white transition-colors">SHIFT Extendable Table</td>
+<td class="py-space-sm px-space-md">Spatial / Furniture</td>
+<td class="py-space-sm px-space-md">Molded Polyethylene</td>
+<td class="py-space-sm px-space-md"><span class="text-secondary-fixed">Prototype v2.4</span></td>
+<td class="py-space-sm px-space-md text-right">
+<a class="inline-flex items-center gap-1 hover:text-primary transition-all duration-200 text-secondary group-hover:translate-x-0.5" data-path="works" href="works.html">
+<span>SPECS</span>
+<span class="transition-transform duration-200 group-hover:translate-x-1">↗</span>
+</a>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/70 hover:text-on-surface transition-colors duration-150 group cursor-pointer" data-target="card-weave">
+<td class="py-space-sm px-space-md font-medium text-primary">
+<span class="inline-block px-1.5 py-0.5 rounded bg-surface-container-highest/60 group-hover:bg-secondary/20 group-hover:text-primary transition-all">JJ-02</span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface font-medium group-hover:text-white transition-colors">WEAVE Strap Chair</td>
+<td class="py-space-sm px-space-md">Seating Architecture</td>
+<td class="py-space-sm px-space-md">Bent Stainless Steel / Webbing</td>
+<td class="py-space-sm px-space-md"><span class="text-primary font-medium">Fabricated &amp; Ready</span></td>
+<td class="py-space-sm px-space-md text-right">
+<a class="inline-flex items-center gap-1 hover:text-primary transition-all duration-200 text-secondary group-hover:translate-x-0.5" data-path="works" href="works.html">
+<span>SPECS</span>
+<span class="transition-transform duration-200 group-hover:translate-x-1">↗</span>
+</a>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/70 hover:text-on-surface transition-colors duration-150 group cursor-pointer" data-target="card-carry">
+<td class="py-space-sm px-space-md font-medium text-primary">
+<span class="inline-block px-1.5 py-0.5 rounded bg-surface-container-highest/60 group-hover:bg-secondary-fixed/20 group-hover:text-primary transition-all">JJ-03</span>
+</td>
+<td class="py-space-sm px-space-md text-on-surface font-medium group-hover:text-white transition-colors">CARRY Modular iPad Bag</td>
+<td class="py-space-sm px-space-md">Everyday Softgoods</td>
+<td class="py-space-sm px-space-md">Molded PET Felt / Webbing</td>
+<td class="py-space-sm px-space-md"><span class="text-tertiary-fixed-dim">Sample Run (10 Units)</span></td>
+<td class="py-space-sm px-space-md text-right">
+<a class="inline-flex items-center gap-1 hover:text-primary transition-all duration-200 text-secondary group-hover:translate-x-0.5" data-path="works" href="works.html">
+<span>SPECS</span>
+<span class="transition-transform duration-200 group-hover:translate-x-1">↗</span>
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Interactive Telemetry & Spotlight Script -->
+<script>
+    (function initStudioMicroInteractions() {
+      const stageViewport = document.getElementById('stage-viewport');
+      const spotlightOverlay = document.getElementById('spotlight-overlay');
+      const telemetryReadout = document.getElementById('telemetry-readout');
+
+      // 1. Ambient Cursor Spotlight inside Photographic Canvas
+      if (stageViewport && spotlightOverlay) {
+        stageViewport.addEventListener('mousemove', (e) => {
+          const rect = stageViewport.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          spotlightOverlay.style.background = `radial-gradient(550px circle at ${x}px ${y}px, rgba(255, 255, 255, 0.085), transparent 70%)`;
+        });
+      }
+
+      // 2. Coordinated Hotspot <-> Product Card Micro-Interactions
+      const items = [
+        {
+          trigger: document.getElementById('hotspot-shift'),
+          beacon: document.getElementById('beacon-shift'),
+          card: document.getElementById('card-shift'),
+          label: '01 / SHIFT TABLE — HDPE Recycled Sliders (Width 680–1120mm)',
+          activeColor: 'border-[#ffb598]'
+        },
+        {
+          trigger: document.getElementById('hotspot-carry'),
+          beacon: document.getElementById('beacon-carry'),
+          card: document.getElementById('card-carry'),
+          label: '03 / CARRY BAG — Thermoformed Heather PET Felt & Magnetic Dock',
+          activeColor: 'border-secondary-fixed'
+        },
+        {
+          trigger: document.getElementById('hotspot-weave'),
+          beacon: document.getElementById('beacon-weave'),
+          card: document.getElementById('card-weave'),
+          label: '02 / WEAVE CHAIR — 304 Stainless Tube Frame & Tensioned Straps',
+          activeColor: 'border-secondary'
+        }
+      ];
+
+      items.forEach(({ trigger, beacon, card, label, activeColor }) => {
+        if (!trigger || !card) return;
+
+        // Hotspot Beacon Hover
+        trigger.addEventListener('mouseenter', () => {
+          card.classList.add('bg-surface-container-high', activeColor, '-translate-y-1.5', 'shadow-2xl');
+          beacon?.classList.add('beacon-highlight');
+          if (telemetryReadout) telemetryReadout.textContent = label;
+        });
+
+        trigger.addEventListener('mouseleave', () => {
+          card.classList.remove('bg-surface-container-high', activeColor, '-translate-y-1.5', 'shadow-2xl');
+          beacon?.classList.remove('beacon-highlight');
+          if (telemetryReadout) telemetryReadout.textContent = '3 Fabricated Objects // Ready for Physical Batch Fabrication';
+        });
+
+        // Bottom Card Hover reflects to Top Beacon & Image
+        card.addEventListener('mouseenter', () => {
+          beacon?.classList.add('beacon-highlight');
+          if (telemetryReadout) telemetryReadout.textContent = label;
+        });
+
+        card.addEventListener('mouseleave', () => {
+          beacon?.classList.remove('beacon-highlight');
+          if (telemetryReadout) telemetryReadout.textContent = '3 Fabricated Objects // Ready for Physical Batch Fabrication';
+        });
+      });
+
+      // 3. Quick Table Row Highlights corresponding card
+      const tableRows = document.querySelectorAll('tbody tr[data-target]');
+      tableRows.forEach(row => {
+        const targetId = row.getAttribute('data-target');
+        const targetCard = document.getElementById(targetId);
+        if (!targetCard) return;
+
+        row.addEventListener('mouseenter', () => {
+          targetCard.classList.add('bg-surface-container-high', '-translate-y-1');
+        });
+        row.addEventListener('mouseleave', () => {
+          targetCard.classList.remove('bg-surface-container-high', '-translate-y-1');
+        });
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container border-t border-outline-variant/30 py-space-xl"><div class="w-full px-margin-mobile md:px-margin grid grid-cols-1 md:grid-cols-12 gap-gutter items-start"><div class="md:col-span-4 flex flex-col gap-space-xs"><span class="font-mono-label text-mono-label text-on-surface uppercase tracking-widest">JASON JONATHAN — PRODUCT DESIGNER / INDONESIA</span><span class="font-mono-spec text-mono-spec text-on-surface-variant uppercase">SIMPLE CORE, PERSONAL FORM.</span></div><div class="md:col-span-4 flex flex-col items-start md:items-center justify-center"><span class="font-mono-spec text-mono-spec text-on-surface-variant uppercase tracking-wider">JAKARTA [GMT+7] // WEST JAVA FABRICATION</span></div><div class="md:col-span-4 flex flex-col md:items-end gap-space-xs"><div class="flex flex-wrap items-center gap-space-xs text-on-surface-variant font-mono-spec text-mono-spec"><a class="hover:text-primary transition-colors uppercase" href="mailto:HELLO@JASONJONATHAN.DESIGN">HELLO@JASONJONATHAN.DESIGN</a><span class="text-outline">•</span><a class="hover:text-primary transition-colors uppercase" href="#">ARE.NA</a><span class="text-outline">•</span><a class="hover:text-primary transition-colors uppercase" href="#">LINKEDIN</a></div><span class="font-mono-label text-mono-label text-outline uppercase tracking-wider mt-space-xs">© 2025 ALL RIGHTS RESERVED</span></div></div></footer></body></html>
